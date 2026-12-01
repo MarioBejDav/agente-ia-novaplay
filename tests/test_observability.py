@@ -44,11 +44,27 @@ class SensitiveDataRedactionTests(unittest.TestCase):
         self.assertNotIn("model", masked)
 
     def test_order_lookup_omits_customer_identity(self):
-        order = json.loads(consultar_pedido.invoke({"id_pedido": "NP-1002"}))
+        order = json.loads(
+            consultar_pedido.invoke(
+                {
+                    "id_pedido": "NP-1002",
+                    "email": "carlos.mendez@example.com",
+                }
+            )
+        )
 
         self.assertNotIn("cliente", order)
         self.assertNotIn("email", order)
         self.assertEqual(order["id_pedido"], "NP-1002")
+
+    def test_order_lookup_rejects_an_unmatched_email_without_leaking_order_data(self):
+        response = consultar_pedido.invoke(
+            {"id_pedido": "NP-1002", "email": "attacker@example.com"}
+        )
+
+        self.assertIn("No se pudo verificar", response)
+        self.assertNotIn("NP-1002", response)
+        self.assertNotIn("24.99", response)
 
 
 if __name__ == "__main__":

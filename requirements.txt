@@ -6,3 +6,5 @@ langfuse>=5,<6
 gradio>=5
 scikit-learn
 python-dotenv
+fastapi
+uvicorn

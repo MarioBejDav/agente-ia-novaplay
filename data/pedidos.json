@@ -48,5 +48,88 @@
     "total": 129.00,
     "club": "Oro",
     "lineas": [{"producto": "Auriculares inalámbricos Nova H9", "tipo": "hardware", "precio": 129.00}]
+  },
+  {
+    "id_pedido": "NP-1006",
+    "cliente": "Sofía Navarro",
+    "email": "sofia.navarro@example.com",
+    "fecha_compra": "2026-11-22",
+    "estado": "Entregado",
+    "total": 69.99,
+    "club": "Plata",
+    "lineas": [{"producto": "Astro Bot (PS5, físico)", "tipo": "fisico", "precio": 69.99}]
+  },
+  {
+    "id_pedido": "NP-1007",
+    "cliente": "Diego Fuentes",
+    "email": "diego.fuentes@example.com",
+    "fecha_compra": "2026-11-23",
+    "estado": "Pago confirmado",
+    "total": 34.99,
+    "club": "Bronce",
+    "lineas": [{"producto": "Stardew Valley (clave Steam)", "tipo": "clave", "precio": 34.99, "clave_canjeada": false}]
+  },
+  {
+    "id_pedido": "NP-1008",
+    "cliente": "Paula Ortega",
+    "email": "paula.ortega@example.com",
+    "fecha_compra": "2026-11-24",
+    "estado": "Entregado",
+    "total": 74.50,
+    "club": "Oro",
+    "lineas": [{"producto": "Mando inalámbrico Nova P5", "tipo": "hardware", "precio": 74.50}]
+  },
+  {
+    "id_pedido": "NP-1009",
+    "cliente": "Adrián Vega",
+    "email": "adrian.vega@example.com",
+    "fecha_compra": "2026-11-25",
+    "estado": "Preparando pedido",
+    "total": 109.98,
+    "club": "Plata",
+    "lineas": [
+      {"producto": "Hollow Knight: Silksong (clave Steam)", "tipo": "clave", "precio": 29.99, "clave_canjeada": false},
+      {"producto": "Ratón gaming Nova M3", "tipo": "hardware", "precio": 79.99}
+    ]
+  },
+  {
+    "id_pedido": "NP-1010",
+    "cliente": "Nuria Campos",
+    "email": "nuria.campos@example.com",
+    "fecha_compra": "2026-11-26",
+    "estado": "Clave entregada",
+    "total": 49.99,
+    "club": "Bronce",
+    "lineas": [{"producto": "Civilization VII (clave Steam)", "tipo": "clave", "precio": 49.99, "clave_canjeada": false}]
+  },
+  {
+    "id_pedido": "NP-1011",
+    "cliente": "Marcos León",
+    "email": "marcos.leon@example.com",
+    "fecha_compra": "2026-11-27",
+    "estado": "Entregado",
+    "total": 159.00,
+    "club": "Oro",
+    "lineas": [{"producto": "Monitor gaming NovaView 27", "tipo": "hardware", "precio": 159.00}]
+  },
+  {
+    "id_pedido": "NP-1012",
+    "cliente": "Irene Vidal",
+    "email": "irene.vidal@example.com",
+    "fecha_compra": "2026-11-28",
+    "estado": "En tránsito",
+    "total": 44.99,
+    "club": "Plata",
+    "lineas": [{"producto": "Prince of Persia: The Lost Crown (PS5, físico)", "tipo": "fisico", "precio": 44.99}]
+  },
+  {
+    "id_pedido": "NP-1013",
+    "cliente": "Hugo Molina",
+    "email": "hugo.molina@example.com",
+    "fecha_compra": "2026-11-29",
+    "estado": "Entregado",
+    "total": 22.99,
+    "club": "Bronce",
+    "lineas": [{"producto": "Celeste (clave Steam)", "tipo": "clave", "precio": 22.99, "clave_canjeada": true}]
   }
 ]

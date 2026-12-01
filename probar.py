@@ -13,6 +13,30 @@ for q in consultas:
     r = buscar(q, k=1)
     print(f"\nP: {q}\n -> {r[0]['titulo'] if r else 'SIN RESULTADO'} ({r[0]['puntuacion'] if r else '-'})")
 
-print("\n", consultar_pedido.invoke({"id_pedido": "NP-1002"})[:120], "...")
-print(registrar_incidencia.invoke({"pedido": "NP-1002", "tipo": "devolucion", "resumen": "prueba"}))
-print(redactar_borrador.invoke({"id_incidencia": "INC-0001", "asunto": "Prueba", "cuerpo": "Hola"}))
+print(
+    "\n",
+    consultar_pedido.invoke(
+        {"id_pedido": "NP-1002", "email": "carlos.mendez@example.com"}
+    )[:120],
+    "...",
+)
+incidencia = registrar_incidencia.invoke(
+    {
+        "pedido": "NP-1002",
+        "email": "carlos.mendez@example.com",
+        "tipo": "devolucion",
+        "resumen": "prueba",
+    }
+)
+print(incidencia)
+id_incidencia = incidencia.split()[1] if incidencia.startswith("Incidencia ") else ""
+if id_incidencia:
+    print(
+        redactar_borrador.invoke(
+            {
+                "id_incidencia": id_incidencia,
+                "asunto": "Prueba",
+                "cuerpo": "Hola",
+            }
+        )
+    )
