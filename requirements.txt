@@ -1,0 +1,8 @@
+deepagents
+langchain
+langchain-openai
+langchain-core
+langfuse>=5,<6
+gradio>=5
+scikit-learn
+python-dotenv

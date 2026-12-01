@@ -1,0 +1,52 @@
+[
+  {
+    "id_pedido": "NP-1001",
+    "cliente": "Lucía Romero",
+    "email": "lucia.romero@example.com",
+    "fecha_compra": "2026-11-18",
+    "estado": "Entregado",
+    "total": 59.99,
+    "club": "Plata",
+    "lineas": [{"producto": "Elden Ring (PS5, físico)", "tipo": "fisico", "precio": 59.99}]
+  },
+  {
+    "id_pedido": "NP-1002",
+    "cliente": "Carlos Méndez",
+    "email": "carlos.mendez@example.com",
+    "fecha_compra": "2026-11-20",
+    "estado": "Clave entregada",
+    "total": 24.99,
+    "club": "Bronce",
+    "lineas": [{"producto": "Hades II (clave Steam)", "tipo": "clave", "precio": 24.99, "clave_canjeada": false}]
+  },
+  {
+    "id_pedido": "NP-1003",
+    "cliente": "Marta Gil",
+    "email": "marta.gil@example.com",
+    "fecha_compra": "2026-11-05",
+    "estado": "Clave entregada",
+    "total": 39.99,
+    "club": "Oro",
+    "lineas": [{"producto": "Baldur's Gate 3 (clave Steam)", "tipo": "clave", "precio": 39.99, "clave_canjeada": true}]
+  },
+  {
+    "id_pedido": "NP-1004",
+    "cliente": "Javier Soto",
+    "email": "javier.soto@example.com",
+    "fecha_compra": "2026-11-12",
+    "estado": "En tránsito",
+    "total": 89.90,
+    "club": "Bronce",
+    "lineas": [{"producto": "Teclado mecánico Nova K75", "tipo": "hardware", "precio": 89.90}]
+  },
+  {
+    "id_pedido": "NP-1005",
+    "cliente": "Elena Ruiz",
+    "email": "elena.ruiz@example.com",
+    "fecha_compra": "2025-03-10",
+    "estado": "Entregado",
+    "total": 129.00,
+    "club": "Oro",
+    "lineas": [{"producto": "Auriculares inalámbricos Nova H9", "tipo": "hardware", "precio": 129.00}]
+  }
+]
