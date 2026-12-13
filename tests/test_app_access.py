@@ -10,6 +10,17 @@ from src import storage
 
 
 class ApplicationAccessTests(unittest.TestCase):
+    def test_chat_streams_typing_indicator_before_response(self):
+        request = object()
+        with patch("app.chat", return_value="Respuesta") as respond:
+            stream = app.chat_con_indicador("Hola", [], request)
+
+            self.assertEqual(next(stream), "···")
+            respond.assert_not_called()
+            self.assertEqual(next(stream), "Respuesta")
+
+        respond.assert_called_once_with("Hola", [], request)
+
     def test_customer_chat_is_public_and_staff_panel_requires_login(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory)

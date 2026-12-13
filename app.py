@@ -6,6 +6,7 @@ import inspect
 import logging
 import os
 import time
+from collections.abc import Iterator
 from urllib.parse import urlencode
 
 import gradio as gr
@@ -122,6 +123,10 @@ input, textarea, select {
 .kpi-card { background:#15111d; border:1px solid #332841; border-radius:15px; padding:17px; }
 .kpi-label { color:#a99fb6; font-size:.85rem; }
 .kpi-value { color:#f4edff; font-size:1.65rem; font-weight:700; margin-top:7px; }
+#incidents-table {
+    width: 100% !important; max-width: 1400px !important;
+    margin-left: auto !important; margin-right: auto !important;
+}
 a { color:#c7a6ff !important; }
 """
 
@@ -172,6 +177,15 @@ def chat(
             )
         except Exception:
             logger.exception("Could not persist chat metrics")
+
+
+def chat_con_indicador(
+    mensaje: str,
+    historial: list[dict] | None,
+    request: gr.Request,
+) -> Iterator[str]:
+    yield "···"
+    yield chat(mensaje, historial, request)
 
 
 def enviar_valoracion(
@@ -350,11 +364,12 @@ def _customer_interface() -> gr.Blocks:
             "sus respuestas y valoraciones para revisión del equipo, no tu mensaje."
         )
         chat_args = {
-            "fn": chat,
+            "fn": chat_con_indicador,
             "examples": EXAMPLES,
             "title": "Asistente Nova",
             "description": "Atención en español y otros idiomas · Siempre con revisión humana para incidencias",
             "api_visibility": "private",
+            "show_progress": "hidden",
         }
         if "type" in inspect.signature(gr.ChatInterface).parameters:
             chat_args["type"] = "messages"
@@ -433,6 +448,9 @@ def _staff_interface() -> gr.Blocks:
             interactive=False,
             label="Incidencias",
             wrap=True,
+            elem_id="incidents-table",
+            min_width=1400,
+            column_widths=[80, 150, 100, 220, 100, 330, 100, 140, 170],
         )
         with gr.Row():
             refresh = gr.Button("Actualizar panel", variant="secondary")
