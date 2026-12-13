@@ -83,6 +83,6 @@ La búsqueda documental usa TF-IDF con n-gramas de caracteres; Langfuse registra
 - `tests/`: pruebas automáticas.
 - `docs/documento.md`: memoria técnica y comprobación de la rúbrica.
 
-La aplicación local escucha en `127.0.0.1`; el `Dockerfile` permite prepararla para un Space, pero aún hay que crear y probar el despliegue. Para la entrega hay que añadir el enlace al agente, el vídeo corto de demostración y varias trazas públicas de Langfuse. El repositorio de GitHub es privado: concede acceso al profesor o cambia su visibilidad antes de entregar.
+La aplicación local escucha en `127.0.0.1`; estas instrucciones sirven para probarla sin desplegarla. El `Dockerfile` permite crear un Space si prefieres entregar un enlace al agente. Para la entrega añade el vídeo corto y asegúrate de que el profesor puede acceder al repositorio, que actualmente es privado. En la versión completa de la Opción A compartida anteriormente también se pedían enlaces públicos a varias trazas de Langfuse; inclúyelos si ese requisito aparece en el enunciado definitivo.
 
 La base de datos local se crea en `output/novaplay.sqlite3`. No se guardan los mensajes completos de los clientes; sí se almacenan respuestas de Nova, valoraciones, métricas e incidencias necesarias para el panel. **No publiques `.env`**: contiene claves y credenciales.

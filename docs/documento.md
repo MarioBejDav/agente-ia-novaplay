@@ -132,14 +132,14 @@ Las consultas reales al modelo pueden variar; hay que ejecutar estas interaccion
 | 3d — Explicar utilidad y decisiones humanas (10 pt) | Sección 4 y controles de la sección 9 describen la tarea, utilidad, límites y revisión humana. | Ninguna mejora técnica obligatoria; revisar acceso al documento. |
 | 3g — Diseño (2 pt) | Arquitectura, modelo, RAG, datos, herramientas y almacenamiento están descritos; el código implementa RAG, acciones y trazas Langfuse opcionales. | Configurar Langfuse y mostrar trazas reales para probar la observabilidad. |
 | 3g — Tareas (2 pt) | El agente ofrece consultas de políticas, consulta de pedido, gestión de incidencias y consulta de estado. | Ejecutar correctamente al menos tres peticiones distintas y enlazar trazas públicas que las evidencien. Las pruebas unitarias no sustituyen esas trazas. |
-| 3g — Aplicación (6 pt) | Hay chat Gradio y panel de operaciones; la aplicación se ejecuta localmente, tiene pruebas y se ha añadido un `Dockerfile` para preparar el despliegue. | Crear y probar un Space accesible, añadir su enlace y demostrar el flujo en vídeo. El arranque local usa `127.0.0.1`; Docker configura `0.0.0.0:7860`. |
+| 3g — Aplicación (6 pt) | Hay chat Gradio y panel de operaciones; la aplicación se ejecuta localmente, tiene pruebas y el README explica cómo probarla. También hay un `Dockerfile` para quien prefiera desplegarla. | Grabar el vídeo de demostración. El enunciado citado permite entregar instrucciones para probar la app en lugar de un enlace desplegado. |
 
 ### Entregables que aún deben completarse
 
 - **Repositorio:** <https://github.com/MarioBejDav/agente-ia-novaplay>. Es privado; invita al profesor o cambia la visibilidad para que pueda corregirlo.
-- **Agente desplegado:** pendiente de crear y probar. El README incluye pasos para desplegarlo en Hugging Face Spaces con Docker.
+- **Agente desplegado o instrucciones para probarlo:** las instrucciones locales están en el README; no hace falta desplegarlo si se acepta la alternativa citada. Si se prefiere un enlace público, el README explica cómo preparar un Space con Docker.
 - **Vídeo corto con varias interacciones:** pendiente de grabar y enlazar.
-- **Varias trazas públicas de Langfuse:** pendiente de generar, compartir y enlazar. No se inventan enlaces en este documento.
+- **Varias trazas públicas de Langfuse:** el texto completo de la Opción A compartido anteriormente las pedía; confirma si también aparecen en la versión definitiva y, si es así, genera, comparte y enlaza varias trazas. No se inventan enlaces en este documento.
 
 ## 12. Tecnologías del curso que se usan y que no
 
