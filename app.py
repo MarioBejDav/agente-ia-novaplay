@@ -581,4 +581,8 @@ def create_application(
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO)
     storage.init_db()
-    uvicorn.run(create_application(), host="127.0.0.1", port=7860)
+    uvicorn.run(
+        create_application(),
+        host=os.getenv("HOST", "127.0.0.1"),
+        port=int(os.getenv("PORT", "7860")),
+    )
